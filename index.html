@@ -352,7 +352,7 @@
     ["小金鱼去哪了","book",  "不到 5 分钟", "ok",   23,  8],
     ["触摸书",     "sense", "5-15 分钟",   "love", 23,  9],
     ["音乐书",     "music", "5-15 分钟",   "love", 23,  9],
-    ["谷雨六面体",  "fine",  "5-15 分钟",   "ok",   23, 11],
+    ["谷雨六面体",  "fine",  "5-15 分钟",   "love", 23, 11],
     ["幼幼宝盒",   "fine",  "5-15 分钟",   "ok",   23, 12]
   ];
 
@@ -390,7 +390,7 @@
   function buildSeed(){
     var now = Date.now();
     return SEED.concat(EXTRA).map(function(t,i){
-      return {id:"s"+i, name:t[0], cat:t[1], age:t[2], tip:t[3], addedAt:now,
+      return {id:"s"+i, name:t[0], cat:t[1], age:t[2], tip:t[3], addedAt:now+i,
               playCount:0, lastPlayed:null, love:0, no:0};
     });
   }
@@ -919,9 +919,9 @@
 
     // 最爱 / 踩雷
     var loved = store.toys.filter(function(t){return (t.love||0)>0;})
-      .sort(function(a,b){return (b.love-a.love)||(b.playCount-a.playCount);}).slice(0,3);
+      .sort(function(a,b){return (b.love-a.love)||((b.addedAt||0)-(a.addedAt||0))||(b.playCount-a.playCount);}).slice(0,3);
     var hated = store.toys.filter(function(t){return (t.no||0)>0;})
-      .sort(function(a,b){return b.no-a.no;}).slice(0,3);
+      .sort(function(a,b){return (b.no-a.no)||((b.addedAt||0)-(a.addedAt||0));}).slice(0,3);
     // 生灰
     var dustyAll = store.toys.filter(function(t){
       var d = t.lastPlayed ? dayDiff(new Date(t.lastPlayed), now) : 999;
