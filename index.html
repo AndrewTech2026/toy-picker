@@ -1,0 +1,1141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF7F0">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADX0lEQVR4nO3dMU7bUBzHcdNkjcQFOAcbPUKnngLWXgLW3qITR2g3eo0u3YjEHAmhLAjyCySxk7+fP58FYchT8vz1s0mIcvZ4e93BJl82bgVxsI04iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNo3jVtdvnv/cbVw0WF0eprNo6NO/L1j3baqbNeRxuLNk8rW/blTr8zxGgj0trKsdNO+vCgn/U62ui0uXLQi6bi2G9tT7ea9TraGLUTxyF75f1tZ72ONlLtxEHvGrkgPfxgPf/x8/W3T3++HXh/GrgytXK8WFzdf7hlgsQRO1hMvo+px7G9gMW0+5h6HGwhDiJx0Hoc1f5uXBW7P5OOY2/bn894OuzZjrFrJ469D9ZUwNO+ZbSxbDQVx957ZfVwsby7ebNxeXez92hdKxp5+vxw7/ugtTjWB+4nX2r58Chf9Tra6DR1WtlpP31+X656HW1Ejr1yvHnxc2gbLyoXV/e/v1923f8dBvrbff31kEZ7+XLVtXf6m7eaxRAvjiwKvNSynsbjJDJvNYu2nR8lkcGvOZQx3rlt84KUEcRh2RjaoDNs5eAUcVg2jmO4ebZyEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOThGHNxgex3DzbOXgRHFYPIY26AxbOThdHBaP8c7t/GiPwT+j96id98quSaQXbb7LfvtjE03B07ELUmrHYdmoOScl4qAmcRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB7XjqPDBM9UsC8xJiTioqUocFQ6UOpY1ZqNKHHVm5OSWZeahUByl5uVUSs1ArTiqzc7EH/uxPzr0Myb4CbTLYlmsnT3eXp/6PlBUudMKdYiDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E46JJnn7u3WIjWyZoAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADX0lEQVR4nO3dMU7bUBzHcdNkjcQFOAcbPUKnngLWXgLW3qITR2g3eo0u3YjEHAmhLAjyCySxk7+fP58FYchT8vz1s0mIcvZ4e93BJl82bgVxsI04iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNo3jVtdvnv/cbVw0WF0eprNo6NO/L1j3baqbNeRxuLNk8rW/blTr8zxGgj0trKsdNO+vCgn/U62ui0uXLQi6bi2G9tT7ea9TraGLUTxyF75f1tZ72ONlLtxEHvGrkgPfxgPf/x8/W3T3++HXh/GrgytXK8WFzdf7hlgsQRO1hMvo+px7G9gMW0+5h6HGwhDiJx0Hoc1f5uXBW7P5OOY2/bn894OuzZjrFrJ469D9ZUwNO+ZbSxbDQVx957ZfVwsby7ebNxeXez92hdKxp5+vxw7/ugtTjWB+4nX2r58Chf9Tra6DR1WtlpP31+X656HW1Ejr1yvHnxc2gbLyoXV/e/v1923f8dBvrbff31kEZ7+XLVtXf6m7eaxRAvjiwKvNSynsbjJDJvNYu2nR8lkcGvOZQx3rlt84KUEcRh2RjaoDNs5eAUcVg2jmO4ebZyEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOThGHNxgex3DzbOXgRHFYPIY26AxbOThdHBaP8c7t/GiPwT+j96id98quSaQXbb7LfvtjE03B07ELUmrHYdmoOScl4qAmcRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB7XjqPDBM9UsC8xJiTioqUocFQ6UOpY1ZqNKHHVm5OSWZeahUByl5uVUSs1ArTiqzc7EH/uxPzr0Myb4CbTLYlmsnT3eXp/6PlBUudMKdYiDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E46JJnn7u3WIjWyZoAAAAASUVORK5CYII=">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="今天玩什么">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="宝宝今天玩什么，摇一下就知道。记录玩过什么、玩得怎么样。">
+
+<title>今天玩什么 · 宝宝玩具盲盒</title>
+<style>
+  :root{
+    --bg:#FFF7F0; --card:#FFFFFF; --ink:#3B3531; --muted:#7A7069;
+    --line:#F1E4D7; --accent:#EF8A6B; --accent-ink:#9C3D1D; --accent-soft:#FDE9E0;
+    --btn:#C05436; --btn-mint:#38845E; --bar:#C05436;
+    --mint:#7FBF9A; --mint-ink:#2F7A57; --mint-soft:#E7F4EC;
+    --gold:#E9C46A; --gold-ink:#8A6414; --gray:#A9A29B;
+    --r:16px; --shadow:0 2px 10px rgba(90,70,55,.07);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    padding-bottom:calc(74px + env(safe-area-inset-bottom));
+    overscroll-behavior-y:contain;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:0 16px}
+  header{padding:20px 0 6px}
+  h1{font-size:21px;margin:0;letter-spacing:.3px}
+  .sub{color:var(--muted);font-size:13px;margin:6px 0 0}
+  .screen{display:none}
+  .screen.on{display:block}
+
+  /* ---------- 盲盒 ---------- */
+  .stage{position:relative;height:216px;display:flex;align-items:center;justify-content:center;margin:2px 0 2px}
+  .box{position:relative;width:132px;height:120px;cursor:pointer;transition:transform .18s}
+  .box:active{transform:scale(.96)}
+  .box .body{position:absolute;bottom:0;left:6px;width:120px;height:88px;border-radius:10px 10px 12px 12px;
+    background:linear-gradient(160deg,#F7B49B,#EF8A6B);box-shadow:0 10px 18px rgba(190,110,80,.22)}
+  .box .body:after{content:"";position:absolute;left:0;right:0;top:30px;height:14px;background:rgba(255,255,255,.35)}
+  .box .lid{position:absolute;top:6px;left:0;width:132px;height:38px;border-radius:10px;
+    background:linear-gradient(160deg,#FFCBBA,#F49B7C);box-shadow:0 4px 10px rgba(190,110,80,.18);transition:transform .5s cubic-bezier(.2,1.5,.4,1),opacity .5s}
+  .box .bow{position:absolute;top:-2px;left:44px;width:44px;height:16px;border-radius:50%;background:#FFF1E8;opacity:.85}
+  .box.shake{animation:shake .6s ease-in-out}
+  @keyframes shake{0%,100%{transform:translateX(0) rotate(0)}20%{transform:translateX(-6px) rotate(-3deg)}
+    40%{transform:translateX(6px) rotate(3deg)}60%{transform:translateX(-4px) rotate(-2deg)}80%{transform:translateX(4px) rotate(2deg)}}
+  .box.open .lid{transform:translateY(-90px) rotate(-16deg);opacity:0}
+  .box.open .body{transform:translateY(6px) scaleY(.96)}
+  .spark{position:absolute;font-size:22px;opacity:0;transition:opacity .3s}
+  .box.open ~ .spark{opacity:1;animation:pop .7s ease-out}
+  @keyframes pop{0%{transform:scale(.4) rotate(-20deg)}60%{transform:scale(1.15) rotate(8deg)}100%{transform:scale(1) rotate(0)}}
+  .hint{text-align:center;color:var(--muted);font-size:13px;margin:0 0 12px}
+
+  /* ---------- 按钮 ---------- */
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;
+    border:none;border-radius:14px;font-size:17px;font-weight:600;font-family:inherit;cursor:pointer;
+    background:var(--btn);color:#fff;box-shadow:0 6px 14px rgba(192,84,54,.26);transition:transform .12s}
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:#fff;color:var(--accent-ink);border:1.5px solid var(--accent-soft);box-shadow:none}
+  .btn.mint{background:var(--btn-mint);color:#fff;box-shadow:0 6px 14px rgba(56,132,94,.26)}
+  .btn.sm{min-height:44px;font-size:15px;border-radius:12px}
+  .btn.flat{background:#F6EFE8;color:var(--ink);box-shadow:none}
+  .row{display:flex;gap:10px}
+  .row>*{flex:1}
+
+  /* ---------- 卡片 ---------- */
+  .card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+  .pick{text-align:center;padding:20px 16px 16px;animation:rise .32s cubic-bezier(.2,1.2,.4,1)}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .pick .emoji{font-size:44px;line-height:1}
+  .pick .name{font-size:24px;font-weight:700;margin:8px 0 6px;letter-spacing:.5px}
+  .tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:20px;background:var(--accent-soft);color:var(--accent-ink);margin:0 4px}
+  .tag.mint{background:var(--mint-soft);color:var(--mint-ink)}
+  .tag.gray{background:#F2EEE9;color:#6F665F}
+  .tip{color:var(--muted);font-size:14px;margin:10px 0 0;line-height:1.6}
+  .three{display:grid;gap:10px}
+  .mini{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#fff;border-radius:14px;
+    border:1.5px solid var(--line);text-align:left;font-family:inherit;font-size:16px;color:var(--ink);cursor:pointer}
+  .mini .e{font-size:26px}
+  .mini small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+  .mini.sel{border-color:var(--accent);background:var(--accent-soft)}
+
+  /* ---------- 玩具库 ---------- */
+  .libhead{display:flex;align-items:center;justify-content:space-between;margin:14px 0 10px}
+  .libhead h2{font-size:16px;margin:0}
+  .chipline{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;-webkit-overflow-scrolling:touch}
+  .chip{flex:none;border:1.5px solid var(--line);background:#fff;color:var(--muted);font-size:13px;
+    min-height:44px;display:inline-flex;align-items:center;padding:8px 13px;border-radius:20px;
+    font-family:inherit;cursor:pointer;white-space:nowrap}
+  .chip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+  .toy{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:9px;box-shadow:var(--shadow)}
+  .toy .e{font-size:24px;flex:none;width:30px;text-align:center}
+  .toy .txt{flex:1;min-width:0}
+  .toy .nm{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .toy .meta{font-size:12px;color:var(--muted);margin-top:2px}
+  .toy .cnt{font-size:12px;color:var(--muted);text-align:right;flex:none}
+  .toy .cnt b{display:block;font-size:15px;color:var(--ink)}
+
+  /* ---------- 复盘 ---------- */
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}
+  .kpi{background:#fff;border:none;font-family:inherit;color:var(--ink);cursor:pointer;
+    border-radius:14px;padding:12px 8px;text-align:center;box-shadow:var(--shadow);position:relative}
+  .kpi:active{transform:scale(.97)}
+  .kpi.on{box-shadow:0 0 0 2px var(--accent) inset,var(--shadow)}
+  .kpi:after{content:"›";position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    color:var(--muted);font-size:15px;opacity:.55}
+  .kpi b{display:block;font-size:22px;line-height:1.2}
+  .kpi span{font-size:12px;color:var(--muted)}
+  .sumline{background:var(--mint-soft);border-radius:14px;padding:13px 14px;font-size:14px;line-height:1.65;color:#265E45;margin-bottom:12px}
+  h3{font-size:14px;margin:18px 0 9px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+  .bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:14px}
+  .bar .lb{width:104px;flex:none;color:var(--ink);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar .track{flex:1;height:10px;background:#F3EBE3;border-radius:6px;overflow:hidden}
+  .bar .fill{height:100%;border-radius:6px;background:var(--bar);transition:width .5s}
+  .bar .vv{width:28px;text-align:right;color:var(--muted);font-size:13px;flex:none}
+  .log{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .log:last-child{border-bottom:none}
+  .log .t{width:52px;flex:none;color:var(--muted);font-size:12px;padding-top:2px}
+  .log .b{flex:1;min-width:0}
+  .log .b .n{font-weight:600}
+  .log .b .note{color:var(--muted);font-size:13px;margin-top:2px;word-break:break-word}
+  .log .r{flex:none;font-size:18px}
+
+  /* ---------- tabbar ---------- */
+  nav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;
+    padding-bottom:env(safe-area-inset-bottom);z-index:30}
+  nav button{flex:1;border:none;background:none;font-family:inherit;font-size:11px;color:var(--muted);
+    padding:9px 0 8px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;min-height:56px}
+  nav button .i{font-size:20px;line-height:1}
+  nav button.on{color:var(--accent-ink);font-weight:600}
+
+  /* ---------- sheet ---------- */
+  .mask{position:fixed;inset:0;background:rgba(50,40,35,.34);opacity:0;pointer-events:none;transition:opacity .22s;z-index:40}
+  .mask.on{opacity:1;pointer-events:auto}
+  .sheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:8px 16px calc(18px + env(safe-area-inset-bottom));
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,.9,.3,1);z-index:41;max-height:88vh;overflow-y:auto}
+  .sheet.on{transform:none}
+  .sheet .grab{width:38px;height:4px;border-radius:3px;background:#E6DDD4;margin:6px auto 14px}
+  .sheet h2{font-size:18px;margin:0 0 4px}
+  .sheet p.d{color:var(--muted);font-size:13px;margin:0 0 14px}
+  .rates{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:6px 0 4px}
+  .rate{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:12px 6px;cursor:pointer;
+    font-family:inherit;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13px}
+  .rate .e{font-size:26px}
+  .rate.on{border-color:var(--accent);background:var(--accent-soft)}
+  .rate.on[data-v="no"]{border-color:var(--gray);background:#F4F1EE}
+  .rate.on[data-v="ok"]{border-color:var(--gold);background:#FDF6E3}
+  input[type=text],textarea,select{width:100%;font-family:inherit;font-size:16px;color:var(--ink);
+    border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#FFFDFB;margin:8px 0}
+  textarea{resize:vertical;min-height:64px}
+  label.f{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+  .empty{text-align:center;color:var(--muted);font-size:14px;padding:28px 10px}
+  .foot{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap}
+  .foot button{flex:1;min-width:120px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);
+    background:#fff;font-family:inherit;font-size:14px;color:var(--muted);cursor:pointer}
+  .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:rgba(59,53,49,.92);color:#fff;
+    font-size:14px;padding:10px 18px;border-radius:22px;opacity:0;transition:.25s;pointer-events:none;z-index:60}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  @media (max-height:700px){
+    header{padding:12px 0 2px}
+    .stage{height:156px}
+    .btn{min-height:48px}
+  }
+
+  /* ---------- 顶部提示条 ---------- */
+  .tipcard{
+    display:flex; align-items:flex-start; gap:10px;
+    background:var(--accent-soft); border:1px solid #F6D3C6; border-radius:14px;
+    padding:11px 12px; margin:2px 0 10px;
+  }
+  .tipcard .txt{flex:1; min-width:0}
+  .tipcard b{display:block; font-size:14px; color:var(--accent-ink); margin-bottom:2px}
+  .tipcard span{display:block; font-size:12px; line-height:1.5; color:#8A5A46}
+  .tipcard button{
+    flex:none; display:flex; align-items:center; justify-content:center;
+    min-height:44px; padding:0 12px;
+    border:1px solid #E9B9A6; background:#fff; color:var(--accent-ink);
+    font-size:13px; border-radius:12px; cursor:pointer; font-family:inherit;
+  }
+  /* ---------- 备份提醒 ---------- */
+  .bktip{
+    margin:0 0 14px; padding:10px 12px; border-radius:12px;
+    background:#FFFDF5; border:1px solid #EFE2BE; color:#7A6222; font-size:12.5px; line-height:1.5;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今天玩什么</h1>
+    <p class="sub" id="subLine">不用想了，摇一下，抽到就玩。</p>
+  </header>
+
+  <!-- 抽一个 -->
+  <section class="screen on" id="sc-draw">
+    <div class="tipcard" id="homeTip" style="display:none">
+      <div class="txt"><b>先「添加到主屏幕」再用</b>
+        <span>点右上角分享 → 「添加到主屏幕」。用普通窗口打开、别用无痕，记录才不会丢。</span></div>
+      <button id="homeTipX" aria-label="知道了">知道了</button>
+    </div>
+    <div class="chipline" id="scopeCats" style="padding:2px 0 6px"></div>
+    <div class="stage">
+      <div class="box" id="box">
+        <div class="bow"></div>
+        <div class="lid"></div>
+        <div class="body"></div>
+      </div>
+      <div class="spark" style="left:22%;top:26%">✨</div>
+      <div class="spark" style="right:20%;top:34%">✨</div>
+    </div>
+    <p class="hint" id="drawHint">点盒子，或者点下面的按钮</p>
+    <div id="pickArea"></div>
+    <div class="row" style="margin-top:4px">
+      <button class="btn" id="btnDraw">摇一摇</button>
+      <button class="btn ghost" id="btnThree" style="flex:.72">抽三个<br><small style="font-size:11px;font-weight:400">给我挑</small></button>
+    </div>
+    <div style="height:10px"></div>
+    <div id="quickStats" class="hint" style="font-size:12px"></div>
+    <div style="height:6px"></div>
+    <button class="btn flat sm" id="btnManual">今天直接给他玩了？记一笔</button>
+  </section>
+
+  <!-- 玩具库 -->
+  <section class="screen" id="sc-lib">
+    <div class="libhead">
+      <h2>玩具库 <span id="libCount" style="color:var(--muted);font-weight:400;font-size:13px"></span></h2>
+      <button class="chip" id="btnAdd" style="border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)">+ 加一个</button>
+    </div>
+    <div class="chipline" id="libCats"></div>
+    <div id="libList"></div>
+  </section>
+
+  <!-- 复盘 -->
+  <section class="screen" id="sc-stats">
+    <div id="statsBody"></div>
+  </section>
+</div>
+
+<nav>
+  <button class="on" data-sc="draw"><span class="i">🎁</span>抽一个</button>
+  <button data-sc="lib"><span class="i">🧸</span>玩具库</button>
+  <button data-sc="stats"><span class="i">📊</span>复盘</button>
+</nav>
+
+<div class="mask" id="mask"></div>
+<div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ================= 数据层 ================= */
+  var KEY = "toybox.v2", KEY_OLD = "toybox.v1", LIB_VERSION = 6;
+  var CATS = [
+    {id:"gross",  name:"大运动",   emoji:"🏃"},
+    {id:"fine",   name:"精细动作", emoji:"✋"},
+    {id:"light",  name:"声光电",   emoji:"💡"},
+    {id:"book",   name:"绘本共读", emoji:"📖"},
+    {id:"sense",  name:"感官探索", emoji:"👁"},
+    {id:"soothe", name:"安抚陪伴", emoji:"🧸"},
+    {id:"together",name:"亲子游戏",emoji:"🤗"},
+    {id:"music",  name:"音乐节奏", emoji:"🎵"},
+    {id:"water",  name:"水与洗澡", emoji:"🛁"}
+  ];
+  function catOf(id){
+    for(var i=0;i<CATS.length;i++) if(CATS[i].id===id) return CATS[i];
+    return {id:id||"other", name:"其他", emoji:"🧩"};
+  }
+
+  // 默认玩具库 = 家里实际这 40 件，按她录的那一版原样搬过来，一件不多一件不少
+  var SEED = [
+    // 大运动 · 4
+    ["爬行模块","gross","8m+","搭成一个小坡或者山洞，人蹲在另一头叫他。"],
+    ["玩具小车","gross","10m+","推着车追他，或者让他推回来，一来一回就是追跑。"],
+    ["学步推车","gross","10m+","装几本书增加重量，推起来更稳，不容易翻。"],
+    ["多功能大火车","gross","","开着让他追，追上了让他按停，按停那一下最开心。"],
+    // 精细动作 · 8
+    ["开心农场","fine","10m+","先只开一个机关，全打开他反而不知道按哪个。"],
+    ["拔萝卜","fine","9m+","先全插好，让他一根根拔；拔完再教他塞回去。"],
+    ["切切乐","fine","12m+","先用手掰不用刀，粘回去那一下他最爱听。"],
+    ["软积木","fine","10m+","搭三块让他推倒。推倒比搭起来更让他上瘾。"],
+    ["互动布书","fine","","有拉链有扣子，让他自己动手，别急着帮他。"],
+    ["幼幼宝盒","fine","","盖子和洞对上了再给，让他自己找哪个盖子配哪个洞。"],
+    ["谷雨六面体","fine","","六面轮着玩，会转的那一面他最买账。"],
+    ["小六面体","fine","","一手一个换着敲，练换手。"],
+    // 声光电 · 4
+    ["游戏桌/游戏盒","light","10m+","扶着站最带劲。先只开一个功能，全开他会懵。"],
+    ["音乐小手机","light","9m+","他按你跟着唱，按到同一首就重复，他会发现按了就有。"],
+    ["大火车","light","12m+","开着让他追，追到了让他自己按停。"],
+    ["故事播放器","light","","先放他听过的那一个，熟悉的声音才留得住他。"],
+    // 绘本共读 · 9
+    ["布书","book","4m+","让他自己翻，翻反了也念，念到哪页算哪页。"],
+    ["立体书","book","10m+","一翻开就有东西立起来，让他自己掀。"],
+    ["撕撕书","book","10m+","就让他撕。撕坏是它该干的活，别拦。"],
+    ["好饿的毛毛虫","book","9m+","用手指当毛毛虫，爬到他手上。"],
+    ["dear zoo","book","","每页藏一只动物，翻之前先问「是什么声音」。"],
+    ["小金鱼去哪了","book","","每页去找他，让他先指，指错了也往下走。"],
+    ["小熊很忙","book","","书上有推拉的小机关，让他自己动手，你别代劳。"],
+    ["触摸书","book","","摸到毛的那一页停一下，让他自己伸手。"],
+    ["Bunny","book","","一页一个动作，念到就跟着做一遍。"],
+    // 感官探索 · 4
+    ["撕撕书","sense","7m+","这本专给他撕，撕坏不心疼，撕完一起收。"],
+    ["牙胶","sense","5m+","出牙期放冰箱冷藏十分钟再给，凉的更管用。"],
+    ["摇铃","sense","5m+","换手摇，练换手；他摇你跟着摇。"],
+    ["触摸书","sense","","不同材质让他摸，摸到扎的那页看他什么反应。"],
+    // 安抚陪伴 · 2
+    ["玩偶","soothe","6m+","让玩偶先跟他打招呼。他熟的那只说话，他才听。"],
+    ["安抚巾","soothe","3m+","睡觉前给他捏着，别洗太勤，味道才是安慰。"],
+    // 亲子游戏 · 2
+    ["手指谣","together","6m+","不用道具，随时能来。「大拇指大拇指你在哪」。"],
+    ["背背驮驮","together","8m+","背在背上走一圈，他会在你肩上笑。"],
+    // 音乐节奏 · 4
+    ["唱歌鸭子","music","3m+","按一下叫一句，他自己会反复按。"],
+    ["唱歌兔子","music","3m+","他按你跟着唱，节奏对上他会笑。"],
+    ["音乐书","music","10m+","一页一首，让他自己按，别替他选。"],
+    ["音乐播放器","music","","先放一首熟的，再换新的，看他在哪一首上停住。"],
+    // 水与洗澡 · 3
+    ["洗澡鸭","water","6m+","捏一下叫一声，他会自己学着捏。"],
+    ["舀水杯","water","12m+","两个杯子互相倒，洗澡时间能多用十分钟。"],
+    ["防水书","water","8m+","洗澡也能翻，撕不坏。"]
+  ];
+
+  // 家里暂时没有、但迟早会买的，添加页里点一下就进库
+  var COMMON = [
+    ["彩虹塔","fine","10m+","先让他拆，拆完再教他一个一个放回去。"],
+    ["磁性画板","fine","12m+","他画一笔你跟着描一笔，画完一擦又干净。"],
+    ["惊喜机关盒","fine","12m+","每个小门后面藏一样东西，藏好让他自己开。"],
+    ["摇摇马","gross","12m+","扶他坐上去，前后慢慢推，别晃太大。"],
+    ["儿童篮球架","gross","12m+","把球递给他，让他自己往筐里塞，塞进去就鼓掌。"],
+    ["沙滩桶铲","gross","12m+","装上沙子再倒出来，比在家玩水还上头。"],
+    ["洗澡捞网","water","12m+","把小鸭子捞给他，捞到了他自己再扔回去。"],
+    ["拉拉布书","book","6m+","拉一下会响，他自己会反复拉。"],
+    ["餐椅挂件","soothe","6m+","吃饭坐不住的时候挂一个，能多坐十分钟。"]
+  ];
+
+  // 之前的通用库不再往默认里塞了（她说用她这一版就好）
+  var EXTRA = [];
+  function uid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
+  function todayKey(d){ d=d||new Date(); return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+  function dayDiff(a,b){ return Math.round((new Date(b)-new Date(a))/86400000); }
+
+  var store = {v:1, toys:[], logs:[], lastPick:null, lastThree:[]};
+  var storageOK = true;
+  function load(){
+    try{
+      var raw = localStorage.getItem(KEY);
+      if(raw){
+        var o = JSON.parse(raw); if(o && o.toys) store = o;
+      } else {
+        // 老版本：玩具换成新的，玩过记录留着
+        var old = localStorage.getItem(KEY_OLD);
+        if(old){ var p = JSON.parse(old); if(p && p.logs) store.logs = p.logs; }
+      }
+    }catch(e){ storageOK = false; }
+    if(!store.toys.length){ seed(); save(); }
+    // 注意：这里任何情况下都不许覆盖用户自己的玩具库（老婆加的东西不能丢）
+    upgradeLib();
+  }
+  function save(){
+    try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){ storageOK=false; }
+  }
+  function seed(){
+    store.toys = buildSeed();
+    store.lib = LIB_VERSION;
+  }
+  function buildSeed(){
+    var now = Date.now();
+    return SEED.concat(EXTRA).map(function(t,i){
+      return {id:"s"+i, name:t[0], cat:t[1], age:t[2], tip:t[3], addedAt:now,
+              playCount:0, lastPlayed:null, love:0, no:0};
+    });
+  }
+
+  // 升级：默认库统一成她那份 40 件。
+  // 只换库，不碰日志；同名同类的玩具把「玩过几次 / 很喜欢 / 不玩」照搬过去。
+  function upgradeLib(){
+    if(store.lib === LIB_VERSION) return 0;
+    var idx = {};
+    store.toys.forEach(function(t){ idx[t.name+"|"+t.cat] = t; });
+    var next = buildSeed();
+    next.forEach(function(t){
+      var o = idx[t.name+"|"+t.cat];
+      if(o){
+        t.playCount = o.playCount||0;
+        t.lastPlayed = o.lastPlayed||null;
+        t.love = o.love||0;
+        t.no = o.no||0;
+      }
+    });
+    store.toys = next;
+    store.removed = [];
+    store.lib = LIB_VERSION;
+    save();
+    return next.length;
+  }
+
+  // 老数据补字段
+  function normalize(){
+    store.removed = store.removed || [];
+    store.toys.forEach(function(t){
+      t.playCount = t.playCount||0; t.love = t.love||0; t.no = t.no||0;
+      if(!t.age) t.age=""; if(!t.tip) t.tip="";
+    });
+    store.logs = store.logs||[];
+  }
+
+  /* ================= 抽取逻辑 ================= */
+  // 全局抽签不参与的三类（自己指定分类时仍然可以抽）
+  var EXCLUDE_GLOBAL = ["soothe","together","water"];
+  var scopeCat = "all";
+  var logFilter = {type:"all", days:null};
+
+  function pool(){
+    var list = store.toys.slice();
+    if(scopeCat === "all"){
+      var d = list.filter(function(t){ return EXCLUDE_GLOBAL.indexOf(t.cat) < 0; });
+      if(d.length) list = d;
+    } else {
+      var c = list.filter(function(t){ return t.cat === scopeCat; });
+      if(c.length) list = c;
+    }
+    return list;
+  }
+
+  function pick(filterIds){
+    var toys = pool();
+    if(filterIds && filterIds.length){
+      var rest = toys.filter(function(t){ return filterIds.indexOf(t.id) < 0; });
+      if(rest.length) toys = rest;
+    }
+    if(!toys.length) return null;
+    var todayCat = {};
+    store.logs.forEach(function(l){ if(l.ts && todayKey(new Date(l.ts))===todayKey()) todayCat[l.cat]=(todayCat[l.cat]||0)+1; });
+    var recent = store.logs.slice(-3).map(function(l){return l.toyId;});
+    var scored = toys.map(function(t){
+      var s = 1/(1+ (t.playCount||0));
+      if(scopeCat==="all" && !todayCat[t.cat]) s *= 2.1;  // 今日没玩过的分类优先（全局抽时才用）
+      var d = t.lastPlayed ? dayDiff(new Date(t.lastPlayed), new Date()) : 999;
+      if(d >= 14) s *= 1.9;                               // 生灰的翻出来
+      if(d < 1) s *= 0.35;                                // 昨天刚玩过，降温
+      if(recent.indexOf(t.id)>=0) s *= 0.15;              // 最近三次抽过的不连抽
+      if((t.no||0) > (t.love||0) && t.playCount>=2) s *= 0.5;  // 明确不喜欢，少抽
+      return {t:t, s:s};
+    });
+    var total = scored.reduce(function(a,b){return a+b.s;},0);
+    var r = Math.random()*total;
+    for(var i=0;i<scored.length;i++){ r -= scored[i].s; if(r<=0) return scored[i].t; }
+    return scored[scored.length-1].t;
+  }
+
+  /* ================= 渲染：抽 ================= */
+  var $ = function(id){ return document.getElementById(id); };
+  var pickArea = $("pickArea"), box = $("box");
+  var current = null, currentThree = [];
+
+  function renderScope(){
+    var wrap = $("scopeCats");
+    var html = '<button class="chip'+(scopeCat==="all"?" on":"")+'" data-c="all">全部</button>';
+    CATS.forEach(function(c){
+      var n = store.toys.filter(function(t){ return t.cat===c.id; }).length;
+      if(!n) return;
+      var ex = EXCLUDE_GLOBAL.indexOf(c.id) >= 0;
+      html += '<button class="chip'+(scopeCat===c.id?" on":"")+'" data-c="'+c.id+'"'+(ex?' title="全局抽不到，选这一类才抽得到"':'')+'>'+
+        c.emoji+' '+c.name+'</button>';
+    });
+    wrap.innerHTML = html;
+    var cs = wrap.querySelectorAll(".chip");
+    for(var i=0;i<cs.length;i++){
+      cs[i].onclick = function(){
+        scopeCat = this.getAttribute("data-c");
+        current = null;
+        pickArea.innerHTML = "";
+        box.classList.remove("open");
+        renderScope();
+        updateDrawHint();
+      };
+    }
+  }
+
+  function updateDrawHint(){
+    var el = $("drawHint");
+    if(scopeCat === "all") el.textContent = "点盒子，或者点下面的按钮";
+    else el.textContent = "只从「"+catOf(scopeCat).name+"」里抽";
+  }
+
+  function showPick(t){
+    current = t;
+    $("drawHint").textContent = scopeCat==="all" ? "抽到就玩，不想玩就换一个"
+      : "「"+catOf(scopeCat).name+"」里抽的，不想玩就换一个";
+    var c = catOf(t.cat);
+    var times = t.playCount ? ("玩过 "+t.playCount+" 次") : "还没玩过";
+    pickArea.innerHTML =
+      '<div class="card pick">'+
+        '<div class="emoji">'+c.emoji+'</div>'+
+        '<div class="name">'+esc(t.name)+'</div>'+
+        '<div><span class="tag">'+c.name+'</span>'+
+          (t.age?'<span class="tag mint">'+esc(t.age)+'</span>':'')+
+          '<span class="tag gray">'+times+'</span></div>'+
+        (t.tip?'<p class="tip">'+esc(t.tip)+'</p>':'')+
+      '</div>'+
+      '<button class="btn mint" id="btnUse">就玩这个</button>'+
+      '<div class="row" style="margin-top:10px">'+
+        '<button class="btn flat sm" id="btnAgain">换一个</button>'+
+        '<button class="btn ghost sm" id="btnSkip">今天不想玩这个</button>'+
+      '</div>';
+    $("btnUse").onclick = function(){ openFeedback(t); };
+    $("btnAgain").onclick = function(){ doDraw([t.id]); };
+    $("btnSkip").onclick = function(){
+      saveLog(t,"no","",true); toast("记下了，下次少抽它"); doDraw([t.id]);
+    };
+  }
+
+  function doDraw(exclude){
+    if(!store.toys.length){ toast("先往玩具库里加几个"); return; }
+    pickArea.innerHTML = "";
+    box.classList.remove("open");
+    box.classList.add("shake");
+    beep();
+    if(navigator.vibrate) try{ navigator.vibrate(18); }catch(e){}
+    setTimeout(function(){
+      box.classList.remove("shake");
+      box.classList.add("open");
+      var t = pick(exclude||[]);
+      if(!t){ toast("玩具库里没有可抽的了"); return; }
+      store.lastPick = t.id; save();
+      setTimeout(function(){ showPick(t); }, 160);
+    }, 620);
+  }
+
+  function doThree(){
+    if(store.toys.length < 3){ toast("玩具库还不到三个"); return; }
+    pickArea.innerHTML = "";
+    box.classList.remove("open");
+    var ex = [];
+    var out = [];
+    for(var i=0;i<3;i++){ var t = pick(ex); if(t){ out.push(t); ex.push(t.id); } }
+    currentThree = out;
+    store.lastThree = out.map(function(t){return t.id;}); save();
+    beep();
+    var html = '<div class="card"><p style="margin:0 0 12px;font-size:15px">三选一，挑一个玩</p><div class="three">';
+    out.forEach(function(t){
+      var c = catOf(t.cat);
+      html += '<button class="mini" data-id="'+t.id+'"><span class="e">'+c.emoji+'</span>'+
+        '<span style="flex:1"><b>'+esc(t.name)+'</b><small>'+c.name+(t.age?' · '+esc(t.age):'')+'</small></span></button>';
+    });
+    html += '</div></div><div id="threeFoot"></div>';
+    pickArea.innerHTML = html;
+    var btns = pickArea.querySelectorAll(".mini");
+    for(var k=0;k<btns.length;k++){
+      btns[k].onclick = function(){
+        for(var j=0;j<btns.length;j++) btns[j].classList.remove("sel");
+        this.classList.add("sel");
+        var t = null, id = this.getAttribute("data-id");
+        out.forEach(function(x){ if(x.id===id) t = x; });
+        current = t;
+        $("threeFoot").innerHTML = '<button class="btn mint" id="btnUse2" style="margin-top:12px">就玩这个</button>';
+        $("btnUse2").onclick = function(){ openFeedback(t); };
+      };
+    }
+  }
+
+  /* ================= 反馈与记录 ================= */
+  var fb = {toy:null, val:"love", note:"", dur:""};
+  function openFeedback(t, src){
+    fb = {toy:t, val:"love", note:"", dur:"", source:src||"draw"};
+    var c = catOf(t.cat);
+    sheet((
+      '<h2>'+c.emoji+' '+esc(t.name)+' 玩得怎么样</h2>'+
+      '<p class="d">'+(fb.source==="manual"?"自己记的，也算进复盘。":"点一个就行，一句话可以留空。" )+'</p>'+
+      '<div class="rates">'+
+        '<button class="rate on" data-v="love"><span class="e">😍</span>很喜欢</button>'+
+        '<button class="rate" data-v="ok"><span class="e">🙂</span>一般</button>'+
+        '<button class="rate" data-v="no"><span class="e">🙅</span>下次不玩了</button>'+
+      '</div>'+
+      '<label class="f">玩了多久</label>'+
+      '<div class="chips" id="durChips">'+
+        '<button class="chip" data-d="不到 5 分钟">不到 5 分钟</button>'+
+        '<button class="chip" data-d="5-15 分钟">5-15 分钟</button>'+
+        '<button class="chip" data-d="15 分钟以上">15 分钟以上</button>'+
+      '</div>'+
+      '<label class="f">留一句话（可空）</label>'+
+      '<textarea id="fbNote" placeholder="比如：只玩了两次就去抢遥控器 / 这次自己会往里放了"></textarea>'+
+      '<div style="height:14px"></div>'+
+      '<button class="btn" id="fbSave">存下来</button>'
+    ), function(){
+      var rates = $("sheetBody").querySelectorAll(".rate");
+      for(var i=0;i<rates.length;i++){
+        rates[i].onclick = function(){
+          for(var j=0;j<rates.length;j++) rates[j].classList.remove("on");
+          this.classList.add("on"); fb.val = this.getAttribute("data-v");
+        };
+      }
+      var dc = $("sheetBody").querySelectorAll("#durChips .chip");
+      for(var k=0;k<dc.length;k++){
+        dc[k].onclick = function(){
+          for(var j=0;j<dc.length;j++) dc[j].classList.remove("on");
+          this.classList.add("on"); fb.dur = this.getAttribute("data-d");
+        };
+      }
+      $("fbSave").onclick = function(){
+        fb.note = ($("fbNote").value||"").trim().slice(0,120);
+        saveLog(fb.toy, fb.val, fb.note, false, fb.dur, fb.source);
+        closeSheet();
+        toast(fb.val==="no" ? "记下了，以后少抽它" : "记下了 ✓");
+        if(fb.source!=="manual"){
+          pickArea.innerHTML = "";
+          box.classList.remove("open");
+        }
+        renderQuickStats(); renderStats();
+      };
+    });
+  }
+
+  function saveLog(t, val, note, skip, dur, src){
+    var c = catOf(t.cat);
+    store.logs.push({id:uid(), ts:Date.now(), toyId:t.id, toyName:t.name, cat:t.cat,
+      catName:c.name, result:val, note:note||"", dur:dur||"", skipped:!!skip, source:src||"draw"});
+    if(store.logs.length > 800) store.logs = store.logs.slice(-800);
+    if(!skip){
+      t.playCount = (t.playCount||0)+1;
+      t.lastPlayed = Date.now();
+      if(val==="love") t.love = (t.love||0)+1;
+      if(val==="no") t.no = (t.no||0)+1;
+    } else {
+      t.no = (t.no||0)+1;
+    }
+    save();
+  }
+
+  /* ================= 渲染：玩具库 ================= */
+  var libFilter = "all";
+  function renderLib(){
+    $("libCount").textContent = "共 "+store.toys.length+" 个";
+    var chips = '<button class="chip'+(libFilter==="all"?" on":"")+'" data-c="all">全部</button>';
+    CATS.forEach(function(c){
+      var n = store.toys.filter(function(t){return t.cat===c.id;}).length;
+      if(n) chips += '<button class="chip'+(libFilter===c.id?" on":"")+'" data-c="'+c.id+'">'+c.emoji+' '+c.name+' '+n+'</button>';
+    });
+    $("libCats").innerHTML = chips;
+    var cs = $("libCats").querySelectorAll(".chip");
+    for(var i=0;i<cs.length;i++){
+      cs[i].onclick = function(){ libFilter = this.getAttribute("data-c"); renderLib(); };
+    }
+    var list = store.toys.filter(function(t){ return libFilter==="all" || t.cat===libFilter; });
+    if(!list.length){ $("libList").innerHTML = '<p class="empty">这一类还没有玩具，点右上角加一个。</p>'; return; }
+    var html = "";
+    list.forEach(function(t){
+      var c = catOf(t.cat);
+      html += '<div class="toy" data-id="'+t.id+'">'+
+        '<div class="e">'+c.emoji+'</div>'+
+        '<div class="txt"><div class="nm">'+esc(t.name)+'</div>'+
+        '<div class="meta">'+c.name+(t.age?' · '+esc(t.age):'')+
+          (t.lastPlayed?(' · '+dayDiff(new Date(t.lastPlayed),new Date())+' 天前玩过'):' · 还没玩过')+'</div></div>'+
+        '<div class="cnt"><b>'+(t.playCount||0)+'</b>次</div></div>';
+    });
+    $("libList").innerHTML = html;
+    var items = $("libList").querySelectorAll(".toy");
+    for(var k=0;k<items.length;k++){
+      items[k].onclick = function(){
+        var id = this.getAttribute("data-id"), t = null;
+        store.toys.forEach(function(x){ if(x.id===id) t=x; });
+        if(t) openEdit(t);
+      };
+    }
+  }
+
+  function openEdit(t){
+    var c = catOf(t.cat);
+    sheet((
+      '<h2>'+c.emoji+' '+esc(t.name)+'</h2>'+
+      '<p class="d">抽到 '+((t.playCount||0))+' 次 · 喜欢 '+((t.love||0))+' 次 · 不玩 '+((t.no||0))+' 次</p>'+
+      '<label class="f">名称</label><input type="text" id="edName" value="'+escAttr(t.name)+'">'+
+      '<label class="f">分类</label><div class="chips" id="edCats">'+
+        CATS.map(function(x){ return '<button class="chip'+(x.id===t.cat?" on":"")+'" data-c="'+x.id+'">'+x.emoji+' '+x.name+'</button>'; }).join("")+
+      '</div>'+
+      '<label class="f">适龄（可空）</label><input type="text" id="edAge" value="'+escAttr(t.age||"")+'" placeholder="8m+ / 12m+">'+
+      '<label class="f">一句玩法</label><textarea id="edTip" placeholder="怎么玩，一句话就够">'+esc(t.tip||"")+'</textarea>'+
+      '<div style="height:12px"></div>'+
+      '<button class="btn" id="edSave">保存</button>'+
+      '<div class="row" style="margin-top:10px">'+
+        '<button class="btn flat sm" id="edDel">删掉这个</button>'+
+      '</div>'
+    ), function(){
+      var picked = t.cat;
+      var cs = $("sheetBody").querySelectorAll("#edCats .chip");
+      for(var i=0;i<cs.length;i++){
+        cs[i].onclick = function(){
+          for(var j=0;j<cs.length;j++) cs[j].classList.remove("on");
+          this.classList.add("on"); picked = this.getAttribute("data-c");
+        };
+      }
+      $("edSave").onclick = function(){
+        var n = ($("edName").value||"").trim();
+        if(!n){ toast("名字不能空着"); return; }
+        t.name = n.slice(0,20); t.cat = picked;
+        t.age = ($("edAge").value||"").trim().slice(0,10);
+        t.tip = ($("edTip").value||"").trim().slice(0,120);
+        save(); closeSheet(); renderLib(); renderStats(); toast("改好了");
+      };
+      $("edDel").onclick = function(){
+        if(!confirm("删掉「"+t.name+"」？")) return;
+        store.toys = store.toys.filter(function(x){ return x.id!==t.id; });
+        store.removed = store.removed || [];
+        if(store.removed.indexOf(t.name) < 0) store.removed.push(t.name);
+        save(); closeSheet(); renderLib(); renderStats(); toast("删掉了");
+      };
+    });
+  }
+
+  function openAdd(){
+    var picked = CATS[0].id;
+    var have = {};
+    store.toys.forEach(function(t){ have[t.name] = 1; });
+    sheet((
+      '<h2>加一个玩具</h2>'+
+      '<p class="d">家里有新的，自己填。以后才买的，下面点一下就进库。</p>'+
+      '<div class="chips" id="nwCommon">'+
+        COMMON.map(function(c,i){
+          var on = have[c[0]];
+          return '<button class="chip'+(on?" on":"")+'" data-i="'+i+'"'+(on?" disabled":"")+'>'+
+            (on?"✓ ":"+ ")+c[0]+'</button>';
+        }).join("")+
+      '</div>'+
+      '<p class="d" style="margin:12px 0 0">或者自己填一个：</p>'+
+      '<label class="f">名称</label><input type="text" id="nwName" placeholder="比如：会叫的小鸭子">'+
+      '<label class="f">分类</label><div class="chips" id="nwCats">'+
+        CATS.map(function(x,i){ return '<button class="chip'+(i===0?" on":"")+'" data-c="'+x.id+'">'+x.emoji+' '+x.name+'</button>'; }).join("")+
+      '</div>'+
+      '<label class="f">适龄（可空）</label><input type="text" id="nwAge" placeholder="8m+">'+
+      '<label class="f">一句玩法（可空）</label><textarea id="nwTip" placeholder="怎么玩，一句话就够"></textarea>'+
+      '<div style="height:14px"></div>'+
+      '<button class="btn" id="nwSave">加进去</button>'
+    ), function(){
+      var cm = $("sheetBody").querySelectorAll("#nwCommon .chip");
+      for(var m=0;m<cm.length;m++){
+        cm[m].onclick = function(){
+          var c = COMMON[parseInt(this.getAttribute("data-i"),10)];
+          if(!c) return;
+          var dup = false;
+          store.toys.forEach(function(t){ if(t.name===c[0]) dup = true; });
+          if(dup){ toast("库里已经有了"); return; }
+          store.toys.push({id:uid(), name:c[0], cat:c[1], age:c[2], tip:c[3],
+            addedAt:Date.now(), playCount:0, lastPlayed:null, love:0, no:0});
+          save(); renderLib();
+          this.className = "chip on"; this.disabled = true; this.textContent = "✓ "+c[0];
+          toast("加了「"+c[0]+"」");
+        };
+      }
+      var cs = $("sheetBody").querySelectorAll("#nwCats .chip");
+      for(var i=0;i<cs.length;i++){
+        cs[i].onclick = function(){
+          for(var j=0;j<cs.length;j++) cs[j].classList.remove("on");
+          this.classList.add("on"); picked = this.getAttribute("data-c");
+        };
+      }
+      $("nwSave").onclick = function(){
+        var n = ($("nwName").value||"").trim();
+        if(!n){ toast("先起个名字"); return; }
+        store.toys.push({id:uid(), name:n.slice(0,20), cat:picked,
+          age:($("nwAge").value||"").trim().slice(0,10), tip:($("nwTip").value||"").trim().slice(0,120),
+          addedAt:Date.now(), playCount:0, lastPlayed:null, love:0, no:0});
+        save(); closeSheet(); renderLib(); toast("加好了");
+        $("nwName").value = "";
+      };
+      setTimeout(function(){ var el=$("nwName"); if(el) el.focus(); }, 260);
+    });
+  }
+
+  /* ================= 渲染：复盘 ================= */
+  /* ---- 手动记一笔（没通过抽签、直接给宝宝玩了） ---- */
+  function openManualLog(){
+    function rows(q){
+      q = (q||"").trim();
+      var list = store.toys.filter(function(t){
+        return !q || t.name.indexOf(q) >= 0 || catOf(t.cat).name.indexOf(q) >= 0;
+      });
+      if(!list.length) return '<p class="empty" style="padding:18px 10px">没找到，点下面「直接写名字」</p>';
+      return list.map(function(t){
+        var c = catOf(t.cat);
+        return '<button class="mini" data-id="'+t.id+'" style="margin-bottom:8px"><span class="e">'+c.emoji+'</span>'+
+          '<span style="flex:1"><b>'+esc(t.name)+'</b><small>'+c.name+(t.age?' · '+esc(t.age):'')+'</small></span></button>';
+      }).join("");
+    }
+    sheet(
+      '<h2>记一笔</h2>'+
+      '<p class="d">今天直接给他玩了，没抽也没关系。选一下是哪个。</p>'+
+      '<input type="text" id="mlSearch" placeholder="搜名字或分类">'+
+      '<div id="mlList" style="max-height:42vh;overflow-y:auto;margin:4px -2px 0">'+rows("")+'</div>'+
+      '<div style="height:12px"></div>'+
+      '<button class="btn ghost sm" id="mlNew">不在库里，直接写名字</button>', function(){
+        var sb = $("sheetBody");
+        function bind(){
+          var bs = sb.querySelectorAll("#mlList .mini");
+          for(var i=0;i<bs.length;i++){
+            bs[i].onclick = function(){
+              var id = this.getAttribute("data-id"), t = null;
+              store.toys.forEach(function(x){ if(x.id===id) t = x; });
+              if(t){ closeSheet(); setTimeout(function(){ openFeedback(t, "manual"); }, 250); }
+            };
+          }
+        }
+        bind();
+        $("mlSearch").oninput = function(){ $("mlList").innerHTML = rows(this.value); bind(); };
+        $("mlNew").onclick = function(){ closeSheet(); setTimeout(openNewName, 240); };
+      }
+    );
+  }
+
+  function openNewName(){
+    var picked = CATS[0].id;
+    sheet(
+      '<h2>今天玩的是什么</h2>'+
+      '<p class="d">写个名字，选个分类，以后抽签也能抽到它。</p>'+
+      '<label class="f">名字</label><input type="text" id="nnName" placeholder="比如：邻居家的摇摇马">'+
+      '<label class="f">分类</label><div class="chips" id="nnCats">'+
+        CATS.map(function(x,i){ return '<button class="chip'+(i===0?" on":"")+'" data-c="'+x.id+'">'+x.emoji+' '+x.name+'</button>'; }).join("")+
+      '</div>'+
+      '<div style="height:14px"></div>'+
+      '<button class="btn" id="nnOk">下一步：记玩得怎么样</button>', function(){
+        var cs = $("sheetBody").querySelectorAll("#nnCats .chip");
+        for(var i=0;i<cs.length;i++){
+          cs[i].onclick = function(){
+            for(var j=0;j<cs.length;j++) cs[j].classList.remove("on");
+            this.classList.add("on"); picked = this.getAttribute("data-c") || CATS[0].id;
+          };
+        }
+        $("nnOk").onclick = function(){
+          var n = ($("nnName").value||"").trim();
+          if(!n){ toast("先写个名字"); return; }
+          var t = {id:uid(), name:n.slice(0,20), cat:picked, age:"", tip:"",
+            addedAt:Date.now(), playCount:0, lastPlayed:null, love:0, no:0};
+          store.toys.push(t); save();
+          closeSheet();
+          setTimeout(function(){ openFeedback(t, "manual"); }, 250);
+        };
+      }
+    );
+  }
+
+  function renderQuickStats(){
+    var wk = store.logs.filter(function(l){ return dayDiff(new Date(l.ts), new Date()) < 7; });
+    var draws = wk.filter(function(l){ return l.source!=="manual"; }).length;
+    var played = wk.filter(function(l){ return !l.skipped; }).length;
+    $("quickStats").textContent = wk.length
+      ? "这 7 天玩了 "+played+" 次"+(draws ? "，其中 "+draws+" 次是抽到的" : "，都是自己记的")
+      : "还没有记录，玩完点一下「就玩这个」就会记下来";
+  }
+
+  function renderStats(){
+    var body = $("statsBody");
+    var now = new Date();
+    var l7 = store.logs.filter(function(l){ return dayDiff(new Date(l.ts), now) < 7; });
+    var l30 = store.logs.filter(function(l){ return dayDiff(new Date(l.ts), now) < 30; });
+    var draws7 = l7.filter(function(l){ return l.source!=="manual"; }).length;
+    var played7 = l7.filter(function(l){ return !l.skipped; }).length;
+    var love7 = l7.filter(function(l){ return l.result==="love"; }).length;
+
+    // 分类分布（近 7 天，没有就看 30 天）
+    var src = l7.length ? l7 : l30;
+    var cnt = {};
+    src.forEach(function(l){ cnt[l.cat] = (cnt[l.cat]||0)+1; });
+    var max = 1; for(var k in cnt){ if(cnt[k]>max) max = cnt[k]; }
+    var bars = "";
+    CATS.forEach(function(c){
+      var n = cnt[c.id]||0;
+      bars += '<div class="bar"><span class="lb">'+c.emoji+' '+c.name+'</span>'+
+        '<span class="track"><span class="fill" style="width:'+(n? Math.max(8, n/max*100):0)+'%"></span></span>'+
+        '<span class="vv">'+n+'</span></div>';
+    });
+
+    // 最爱 / 踩雷
+    var loved = store.toys.filter(function(t){return (t.love||0)>0;})
+      .sort(function(a,b){return (b.love-a.love)||(b.playCount-a.playCount);}).slice(0,3);
+    var hated = store.toys.filter(function(t){return (t.no||0)>0;})
+      .sort(function(a,b){return b.no-a.no;}).slice(0,3);
+    // 生灰
+    var dustyAll = store.toys.filter(function(t){
+      var d = t.lastPlayed ? dayDiff(new Date(t.lastPlayed), now) : 999;
+      return d >= 14;
+    });
+    var dusty = dustyAll.slice(0,6);
+
+    // 一句话总结
+    var sum = "";
+    if(!store.logs.length){
+      sum = "还没有记录。抽一个，玩完点「就玩这个」，我就能告诉你他最近偏哪一类。";
+    } else {
+      var topCat = null, topN = 0;
+      for(var id in cnt){ if(cnt[id]>topN){ topN=cnt[id]; topCat=id; } }
+      var zeroCats = CATS.filter(function(c){ return !cnt[c.id]; }).map(function(c){return c.name;}).slice(0,2);
+      var period = l7.length ? "这 7 天" : "这 30 天";
+      var playedP = src.filter(function(l){ return !l.skipped; }).length;
+      var drawsP = src.filter(function(l){ return l.source!=="manual"; }).length;
+      sum = period+"玩了 "+playedP+" 次"+(drawsP ? "，其中 "+drawsP+" 次是抽到的" : "，都是自己记的")+"。";
+      if(topCat) sum += "玩得最多的是"+catOf(topCat).name+"。";
+      if(zeroCats.length) sum += zeroCats.join("、")+"一次都还没玩，可以往那边补一补。";
+      if(loved.length) sum += "他最喜欢的是「"+loved[0].name+"」。";
+      if(dustyAll.length) sum += "还有 "+dustyAll.length+" 个玩具放着没动。";
+    }
+
+    // 备份提醒：有记录、又超过 7 天没备份过，就提一句
+    var lastExp = store.lastExport || 0;
+    var expDays = lastExp ? dayDiff(new Date(lastExp), now) : null;
+    var bkTip = "";
+    if(store.logs.length && (expDays === null || expDays >= 7)){
+      bkTip = '<div class="bktip">'+
+        (expDays === null ? "还没备份过。" : "上次备份是 "+expDays+" 天前。")+
+        '记录只存在这台手机上，清缓存或者换手机就没了。往下滑点「导出备份」存一份。</div>';
+    }
+
+    // 记录列表（支持从 KPI 点进来做筛选）
+    var logsHtml = "";
+    var srcLogs = store.logs.filter(function(l){
+      if(logFilter.days && dayDiff(new Date(l.ts), now) >= logFilter.days) return false;
+      if(logFilter.type === "draw" && (l.source === "manual" || l.skipped)) return false;
+      if(logFilter.type === "played" && l.skipped) return false;
+      if(logFilter.type === "love" && l.result !== "love") return false;
+      return true;
+    });
+    var recent = srcLogs.slice(-40).reverse();
+    var fName = {draw:"抽到的", played:"玩过的", love:"很喜欢的"}[logFilter.type] || "";
+    if(!recent.length){
+      logsHtml = logFilter.type === "all"
+        ? '<p class="empty">还没有玩过记录。</p>'
+        : '<p class="empty">这一条筛选下还没有记录。</p>';
+    }
+    recent.forEach(function(l){
+      var d = new Date(l.ts);
+      var ds = (d.getMonth()+1)+"/"+d.getDate()+" "+("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2);
+      var face = l.skipped ? "⏭" : (l.result==="love"?"😍":(l.result==="no"?"🙅":"🙂"));
+      logsHtml += '<div class="log"><span class="t">'+ds+'</span><span class="b">'+
+        '<span class="n">'+esc(l.toyName)+'</span>'+
+        '<span style="color:var(--muted);font-size:12px"> · '+esc(l.catName||catOf(l.cat).name)+(l.dur?' · '+esc(l.dur):'')+'</span>'+
+        (l.source==="manual"?'<span style="color:var(--muted);font-size:12px"> · 自己记的</span>':'')+
+        (l.note?'<div class="note">'+esc(l.note)+'</div>':'')+'</span><span class="r">'+face+'</span></div>';
+    });
+
+    body.innerHTML =
+      '<button class="btn ghost sm" id="btnManual2" style="margin-bottom:12px">＋ 记一笔：今天玩了什么</button>'+
+      '<div class="kpis">'+
+        '<button class="kpi'+(logFilter.type==="draw"?" on":"")+'" data-f="draw"><b>'+draws7+'</b><span>7 天抽了</span></button>'+
+        '<button class="kpi'+(logFilter.type==="played"?" on":"")+'" data-f="played"><b>'+played7+'</b><span>真的玩了</span></button>'+
+        '<button class="kpi'+(logFilter.type==="love"?" on":"")+'" data-f="love"><b>'+love7+'</b><span>很喜欢</span></button>'+
+      '</div>'+ bkTip +
+      '<div class="sumline">'+esc(sum)+'</div>'+
+      '<h3>玩的是哪几类</h3><div class="card" style="padding:14px 16px">'+
+        (src.length? bars : '<p class="empty" style="padding:12px">还没有数据</p>')+'</div>'+
+      '<h3>他最买账</h3>'+
+      (loved.length ? loved.map(function(t){
+        return '<div class="toy"><div class="e">'+catOf(t.cat).emoji+'</div><div class="txt"><div class="nm">'+esc(t.name)+'</div>'+
+        '<div class="meta">喜欢 '+t.love+' 次 · 玩过 '+t.playCount+' 次</div></div></div>';
+      }).join("") : '<p class="empty" style="padding:10px">还没有标过「很喜欢」</p>')+
+      (hated.length ? '<h3>可以先收起来</h3>'+hated.map(function(t){
+        return '<div class="toy"><div class="e">'+catOf(t.cat).emoji+'</div><div class="txt"><div class="nm">'+esc(t.name)+'</div>'+
+        '<div class="meta">说了 '+t.no+' 次不玩</div></div></div>';
+      }).join("") : '')+
+      (dusty.length ? '<h3>生灰了，翻出来试试</h3>'+dusty.map(function(t){
+        var d = t.lastPlayed ? dayDiff(new Date(t.lastPlayed), now)+' 天没玩' : '还没玩过';
+        return '<div class="toy" data-draw="'+t.id+'"><div class="e">'+catOf(t.cat).emoji+'</div><div class="txt"><div class="nm">'+esc(t.name)+'</div>'+
+        '<div class="meta">'+d+'</div></div><div class="cnt" style="color:var(--accent-ink)">抽它 →</div></div>';
+      }).join("") : '')+
+      '<h3 id="logH">玩过什么'+(fName ? ' · 近 7 天'+fName : '')+
+        (fName ? ' <button class="chip" id="logClear" style="min-height:28px;padding:2px 10px;font-size:12px;margin-left:4px">清除</button>' : '')+
+      '</h3><div class="card" id="logSection" style="padding:6px 16px">'+logsHtml+'</div>'+
+      '<div class="foot">'+
+        '<button id="btnExport">导出备份</button>'+
+        '<button id="btnImport">导入备份</button>'+
+        '<button id="btnResetLib">恢复默认玩具库</button>'+
+        '<button id="btnClear">清空记录</button>'+
+      '</div>'+
+      '<p style="color:var(--muted);font-size:12px;text-align:center;margin:14px 0 24px">'+
+        '数据只存在这台手机的浏览器里。换手机前先导出备份。<br>'+
+        '<span style="opacity:.7">版本 v6 · 库内 '+store.toys.length+' 件 · 2026-12-09</span></p>'+
+      '<input type="file" id="fileIn" accept=".json,application/json" style="display:none">';
+
+    var dd = body.querySelectorAll("[data-draw]");
+    $("btnManual2").onclick = openManualLog;
+    var kbs = body.querySelectorAll(".kpi");
+    for(var ki=0;ki<kbs.length;ki++){
+      kbs[ki].onclick = function(){
+        var f = this.getAttribute("data-f");
+        logFilter = (logFilter.type === f) ? {type:"all", days:null} : {type:f, days:7};
+        renderStats();
+        setTimeout(function(){
+          var el = document.getElementById("logSection");
+          if(el) el.scrollIntoView({behavior:"smooth", block:"center"});
+        }, 70);
+      };
+    }
+    if($("logClear")) $("logClear").onclick = function(){
+      logFilter = {type:"all", days:null}; renderStats();
+    };
+    for(var i=0;i<dd.length;i++){
+      dd[i].onclick = function(){
+        var id = this.getAttribute("data-draw"), t=null;
+        store.toys.forEach(function(x){ if(x.id===id) t=x; });
+        if(t){ go("draw"); showPick(t); }
+      };
+    }
+    $("btnExport").onclick = function(){
+      var blob = new Blob([JSON.stringify(store,null,1)], {type:"application/json"});
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "玩具盲盒备份-"+todayKey()+".json";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+      store.lastExport = Date.now(); save();
+      renderStats();
+      toast("已导出");
+    };
+    $("btnImport").onclick = function(){ $("fileIn").click(); };
+    $("fileIn").onchange = function(){
+      var f = this.files && this.files[0]; if(!f) return;
+      var r = new FileReader();
+      r.onload = function(){
+        try{
+          var o = JSON.parse(r.result);
+          if(!o || !o.toys || !o.logs) throw new Error("格式不对");
+          if(!confirm("导入会覆盖现在的玩具和记录，确定吗？")) return;
+          store = o; normalize(); save(); renderLib(); renderStats(); renderQuickStats();
+          toast("导入好了");
+        }catch(e){ toast("这个文件读不了"); }
+      };
+      r.readAsText(f);
+      this.value = "";
+    };
+    $("btnClear").onclick = function(){
+      if(!confirm("清空所有玩过记录？玩具库会保留。")) return;
+      store.logs = [];
+      store.toys.forEach(function(t){ t.playCount=0; t.lastPlayed=null; t.love=0; t.no=0; });
+      save(); renderStats(); renderQuickStats(); toast("记录清空了");
+    };
+    $("btnResetLib").onclick = function(){
+      if(!confirm("把玩具库恢复成默认的 "+(SEED.length+EXTRA.length)+" 件？自己加的会被清掉，玩过记录保留。")) return;
+      store.toys = buildSeed();
+      store.removed = [];
+      save(); renderLib(); renderStats(); renderQuickStats(); toast("玩具库已恢复");
+    };
+  }
+
+  /* ================= 通用 UI ================= */
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function escAttr(s){ return esc(s).replace(/"/g,"&quot;"); }
+
+  var toastTimer = null;
+  function toast(msg){
+    var el = $("toast"); el.textContent = msg; el.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove("on"); }, 1600);
+  }
+
+  var sheetCb = null;
+  function sheet(html, cb){
+    $("sheetBody").innerHTML = html;
+    $("mask").classList.add("on");
+    $("sheet").classList.add("on");
+    sheetCb = cb || null;
+    if(sheetCb) setTimeout(sheetCb, 30);
+  }
+  function closeSheet(){
+    $("mask").classList.remove("on");
+    $("sheet").classList.remove("on");
+  }
+  $("mask").onclick = closeSheet;
+
+  var ac = null;
+  function beep(){
+    try{
+      if(!ac){ var AC = window.AudioContext||window.webkitAudioContext; if(!AC) return; ac = new AC(); }
+      var o = ac.createOscillator(), g = ac.createGain();
+      o.type="sine"; o.frequency.value = 660;
+      g.gain.setValueAtTime(.05, ac.currentTime);
+      g.gain.exponentialRampToValueAtTime(.001, ac.currentTime+.16);
+      o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime+.17);
+    }catch(e){}
+  }
+
+  function go(sc){
+    var ss = document.querySelectorAll(".screen");
+    for(var i=0;i<ss.length;i++) ss[i].classList.remove("on");
+    $("sc-"+sc).classList.add("on");
+    var nb = document.querySelectorAll("nav button");
+    for(var j=0;j<nb.length;j++) nb[j].classList.toggle("on", nb[j].getAttribute("data-sc")===sc);
+    if(sc==="lib") renderLib();
+    if(sc==="stats") renderStats();
+    if(sc==="draw"){ renderQuickStats(); renderScope(); }
+    window.scrollTo(0,0);
+  }
+
+  /* ================= 首次使用提示 ================= */
+  function isStandalone(){
+    if(window.navigator.standalone === true) return true;
+    try{ return !!(window.matchMedia && window.matchMedia("(display-mode: standalone)").matches); }
+    catch(e){ return false; }
+  }
+  function initHomeTip(){
+    var el = $("homeTip"); if(!el) return;
+    if(isStandalone()) return;                     // 已经从主屏幕打开，不用提示
+    var done = false;
+    try{ done = localStorage.getItem("toybox.tip") === "1"; }catch(e){}
+    if(done) return;
+    el.style.display = "flex";
+    $("homeTipX").onclick = function(){
+      el.style.display = "none";
+      try{ localStorage.setItem("toybox.tip","1"); }catch(e){}
+    };
+  }
+
+  /* ================= 绑定 ================= */
+  load(); normalize();
+
+  var nb = document.querySelectorAll("nav button");
+  for(var i=0;i<nb.length;i++){
+    nb[i].onclick = function(){ go(this.getAttribute("data-sc")); };
+  }
+  $("btnDraw").onclick = function(){ doDraw(current?[current.id]:[]); };
+  $("btnManual").onclick = openManualLog;
+  $("btnThree").onclick = doThree;
+  box.onclick = function(){ doDraw(current?[current.id]:[]); };
+  $("btnAdd").onclick = openAdd;
+
+  renderQuickStats();
+  if(!storageOK) setTimeout(function(){ toast("这个浏览器不让存数据，记录会丢"); }, 800);
+  renderScope();
+  updateDrawHint();
+  initHomeTip();
+})();
+</script>
+</body>
+</html>
